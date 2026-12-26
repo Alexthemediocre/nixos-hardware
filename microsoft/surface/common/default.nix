@@ -20,12 +20,12 @@ let
   supportedKernels =
     let
       lts-kernel = {
-        version = "6.18.60";
-        hash = "sha256-PC9E72rMAhp61ETZoubsHvSI/wk2h5PQAEpggPadYh4=";
+        version = "6.18.70";
+        hash = "sha256-kiJhgLKuu5KlDnGEL4TZTQMqxbvKOK27n9l13eukwxw=";
       };
       stable-kernel = {
-        version = "7.3.1";
-        hash = "sha256-+llarZNzT4KcljwqkO98NnMiT9f9rntJQG45fN4t4jE=";
+        version = "7.3.10";
+        hash = "sha256-QtDpenVz83e5jzcraaccTnVRyWlJN5FxNPB21JYQMKE=";
       };
 
     in
@@ -42,8 +42,8 @@ let
   linux-surface = pkgs.fetchFromGitHub {
     owner = "linux-surface";
     repo = "linux-surface";
-    rev = "668a0208b4a713641f7f04a73631008b1f522257";
-    hash = "sha256-RnlQMpIPTE+QbFlMMwq5Qj95tlVkyRkR8WqaPlivMXM=";
+    rev = "b9c7ea762c1c4932ca804525447bc571eb88ce90";
+    hash = "sha256-OSMPQ1JnUS4XqPKkwCpnC633yQ0n+XoFTC59CBIIuwY=";
   };
 
   # Fetch and build the kernel
